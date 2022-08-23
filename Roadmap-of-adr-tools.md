@@ -7,7 +7,8 @@ gantt
         Start of Boron Release : boron-1, 2022-08-19, 0d
         ADR page title         : done, boron-1, 2022-08-20, 2022-08-24
         Timelines              : active, boron-2, after boron-1,  10d
-        Boron Release Ready    : boron-done, after boron-2, 0d
+        Deploy using Github Actions : done, boron-3, after boron-2, 10d
+        Boron Release Ready    : boron-done, after boron-3, 0d
     
     section Release 1.5.0 "Carbon"
         Different formats of ADRs :  carbon-1, after boron-done, 10d
