@@ -4,11 +4,13 @@ gantt
     title Roadmap for adr-tools
     dateFormat  YYYY-MM-DD
     section Release 1.4.0 "Boron"
-        Start of Boron Release : boron-1, 2022-08-19, 0d
-        ADR page title         : done, boron-1, 2022-08-20, 2022-08-24
-        Timelines              : active, boron-2, after boron-1,  10d
-        Deploy using Github Actions : done, boron-3, after boron-2, 10d
-        Boron Release Ready    : boron-done, after boron-3, 0d
+        Start of Boron Release : boron-0, 2022-08-19, 0d
+        Remove/Upggrade Bootstrap : done, boron-1,2022-08-20, 2022-08-24 
+        ADR page title         : done, boron-2, 2022-08-20, 2022-08-24
+        Timelines              : active, boron-3, after boron-1,  10d
+        Deploy using Github Actions : done, boron-4, after boron-1, 10d
+        Improve Accessibility  : done, boron-5, after boron-1, 10d
+        Boron Release Ready    : boron-done, after boron-5, 0d
     
     section Release 1.5.0 "Carbon"
         Different formats of ADRs :  carbon-1, after boron-done, 10d
