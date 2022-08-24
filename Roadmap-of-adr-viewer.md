@@ -1,7 +1,10 @@
+The following is an indicative roadmap for the adr-viewer tool.
+
+This roadmap is meant to be representative only, and, whilst every effort will be made to comply, some features may not make a release, or be discarded altogether, others may be delayed, nor will any release necessarily be on the date publicised.
 
 ```mermaid
 gantt
-    title Roadmap for adr-tools
+    title Roadmap for adr-viewer
     dateFormat  YYYY-MM-DD
     section Release 1.4.0 "Boron"
         Start of Boron Release : boron-0, 2022-08-19, 0d
